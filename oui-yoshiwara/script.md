@@ -201,3 +201,16 @@ Kyokoさんの好み（確認済み）：顔は美しく丁寧に。描き込み
 - S7：寄せた案で確定（s7_v2_crop_test.jpg。指を画面の外に出し、持つ位置を見せない）
 - S6：持つ位置の手直しはまだ。手の参考として、映画の昼の場面から手元だけを切り出した brush_grip_ref_noface.jpg（顔なし）を使う
 - S6 v3（s6_v3_grip_ref.png）：手元の切り出し写真を参考に添付。持つ位置は少し下がったが、指の形が崩れた。参考写真自体が、手首で切れて縮んで見え、不気味（Kyokoさん）。映画の夜の場面のスクショでは、応為は長い筆の軸の中ほどを持って斜めに構えており、S6 v2 の持ち方に近い
+- S6：v2（s6_v2_chatgpt.png）で確定。持つ位置は高めだが、指の形が自然（Kyokoさん）
+
+## 応為のカット 確定一覧（動画化に使う画像）
+
+| カット | 画像 | 動画化 |
+|---|---|---|
+| S1 | cut1_chatgpt_noflower.png | Kling |
+| S2 | s2_chatgpt.png | Kling |
+| S3 | s3_chatgpt_clean.png | Kling（カメラ固定）→ 縦縞の影と寄りは編集で |
+| S4 | s4_v8_dark.png | Kling |
+| S5 | s5_chatgpt_v2_redrawn.png | Kling |
+| S6 | s6_v2_chatgpt.png | Kling |
+| S7 | s7_v2_crop_test.jpg | Kling |
