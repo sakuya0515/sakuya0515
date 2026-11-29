@@ -222,3 +222,4 @@ Kyokoさんの好み（確認済み）：顔は美しく丁寧に。描き込み
 - S3 動画 MiniMax H3（s3_motion_minimax.mp4、5.2秒）：まばたき、目を細める。カメラほぼ固定。AIが顔に縦の光の帯を一本加えた。→ 格子の影を編集で重ね、ゆっくり横に流した版：s3_motion_stripes.mp4（clips/S3_profile_stripes.mp4）
 - S4 動画 MiniMax H3（s4_motion_minimax.mp4、5.2秒）：指をそろえたまま炎の奥にとどまり、ゆっくり傾く。後半で親指が少し離れ、手がやや丸まる。指の本数・形は崩れず、炎にも触れない。ゆっくり寄る（clips/S4_hand_flame.mp4）
 - S4 動画 Seedance（s4_motion_seedance_small.mp4、10秒、確認用に1280×720へ縮小）：手に向かって強く寄る。手は平らなまま傾かない。寄るにつれ指の縁の赤い透けが強く見える。後半はろうそくの下が画面から外れる。指は崩れない
+- S4 動画：Seedance で確定（Kyokoさん）。clips/S4_hand_flame.mp4 は今は確認用の縮小版。元のファイルは大きくて貼れないため、Google Drive 経由で受け取る予定
