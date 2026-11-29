@@ -220,3 +220,4 @@ Kyokoさんの好み（確認済み）：顔は美しく丁寧に。描き込み
 - S1 動画：MiniMax H3 版で確定（clips/S1_paper.mp4）
 - S2 動画 MiniMax H3（s2_motion_minimax.mp4、5.2秒、2560×1440）：振り向かない。後れ毛が夜風で揺れる。格子はまっすぐ保たれ、中の遊女はぼんやりのまま。ゆっくり寄る。→ 確定候補（clips/S2_lattice_back.mp4）
 - S3 動画 MiniMax H3（s3_motion_minimax.mp4、5.2秒）：まばたき、目を細める。カメラほぼ固定。AIが顔に縦の光の帯を一本加えた。→ 格子の影を編集で重ね、ゆっくり横に流した版：s3_motion_stripes.mp4（clips/S3_profile_stripes.mp4）
+- S4 動画 MiniMax H3（s4_motion_minimax.mp4、5.2秒）：指をそろえたまま炎の奥にとどまり、ゆっくり傾く。後半で親指が少し離れ、手がやや丸まる。指の本数・形は崩れず、炎にも触れない。ゆっくり寄る（clips/S4_hand_flame.mp4）
