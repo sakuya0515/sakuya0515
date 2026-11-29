@@ -214,3 +214,4 @@ Kyokoさんの好み（確認済み）：顔は美しく丁寧に。描き込み
 | S5 | s5_chatgpt_v2_redrawn.png | Kling |
 | S6 | s6_v2_chatgpt.png | Kling |
 | S7 | s7_v2_crop_test.jpg | Kling |
+- S1 動画の試作（s1_motion_trial.mp4、5.2秒、2560×1440、ツール未確認）：花飾りのあるカット1から作成。顔と画風は最後まで保たれた。筆を紙に下ろし、短い線を一本引く。ろうそくが揺れる。カメラはほぼ固定
